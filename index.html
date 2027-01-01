@@ -1,116 +1,30 @@
-<!DOCTYPE html>
-<html lang="hi">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#100b22">
-<meta name="description" content="A little Diwali surprise for Jyoti">
-<title>For Jyoti ✨</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d1c"><meta name="description" content="A New Year love note, made with love for Jyoti.">
+<title>For Jyoti — Hello, 2027</title>
 <style>
-:root{--gold:#ffd98a;--amber:#ff9f43;--cream:#fff2d4;--night:#100b22}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% 18%,#342044 0%,#17102c 42%,#090817 100%);color:var(--cream);font-family:Georgia,"Noto Serif Devanagari",serif;overflow-x:hidden}
-.stars,.stars:before,.stars:after{position:fixed;inset:0;pointer-events:none;content:"";background-image:radial-gradient(2px 2px at 12% 20%,#fff 45%,transparent 55%),radial-gradient(1px 1px at 70% 12%,#ffe6ad 45%,transparent 55%),radial-gradient(1.5px 1.5px at 85% 42%,#fff 45%,transparent 55%),radial-gradient(1px 1px at 28% 68%,#ffe6ad 45%,transparent 55%),radial-gradient(1px 1px at 52% 83%,#fff 45%,transparent 55%);opacity:.55;z-index:0}
-.stars:before{transform:translate(20px,30px);opacity:.5}.stars:after{transform:translate(-25px,60px);opacity:.35}
-section{position:relative;z-index:1;min-height:100svh;padding:72px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.hero{min-height:100svh}
-.eyebrow{letter-spacing:.32em;text-transform:uppercase;font:11px Arial,sans-serif;color:#e9b96f}
-h1{font-size:clamp(48px,13vw,78px);line-height:1.05;margin:18px 0 12px;color:var(--gold);font-weight:400;text-shadow:0 0 30px #ffb84d55}
-.name{font-size:clamp(27px,7vw,38px);color:#fff0ce;margin:8px 0 22px}
-.quote{max-width:560px;font-size:clamp(19px,5vw,24px);line-height:1.9;color:#f7e7cd}
-.rule{width:75px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px auto}
-.hint{font:12px Arial,sans-serif;letter-spacing:.12em;color:#d7bca0;margin-top:42px;animation:pulse 2s infinite}
-.scroll{font-size:24px;margin-top:10px;color:var(--gold)}
-@keyframes pulse{50%{opacity:.48}}
-.section-title{font-size:clamp(28px,7vw,40px);font-weight:400;color:var(--gold);margin:0 0 12px}
-.sub{font:13px/1.7 Arial,sans-serif;color:#d4c0ad;max-width:340px;margin:0 auto 35px}
-.diyas{display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,3vw,20px);width:100%;max-width:440px;margin:10px auto 26px}
-.diya-button{border:0;background:transparent;padding:8px 2px;cursor:pointer;min-width:0;flex:1;max-width:92px;color:inherit;-webkit-tap-highlight-color:transparent}
-.diya-button:focus-visible{outline:2px solid var(--gold);border-radius:16px}
-.bowl{height:35px;width:100%;max-width:78px;margin:auto;position:relative;background:linear-gradient(180deg,#f8c36b,#a94d28 65%,#612a2d);border-radius:8px 8px 35px 35px;box-shadow:inset 0 5px 7px #ffe3a077,0 8px 15px #0008;transform:perspective(40px) rotateX(-5deg)}
-.bowl:before{content:"";position:absolute;top:-5px;left:-3%;width:106%;height:10px;border-radius:50%;background:linear-gradient(#ffe0a0,#b66b39)}
-.flame{position:absolute;left:50%;bottom:29px;width:14px;height:25px;transform:translateX(-50%) scale(.2);opacity:0;background:radial-gradient(ellipse at 50% 72%,#fffbd2 0 16%,#ffdb69 35%,#ff8b26 68%,transparent 72%);border-radius:70% 10% 70% 70%;filter:drop-shadow(0 0 9px #ffad38);transform-origin:bottom;transition:all .5s}
-.diya-button.lit .flame{opacity:1;transform:translateX(-50%) scale(1);animation:flicker .7s infinite alternate}
-@keyframes flicker{to{filter:drop-shadow(0 0 15px #ffd36a);transform:translateX(-50%) scale(1.08,.94)}}
-.diya-label{display:block;font:10px Arial,sans-serif;color:#d6bfa8;margin-top:13px;letter-spacing:.08em}
-.diya-button.lit .diya-label{color:var(--gold)}
-.tap-note{font:12px Arial,sans-serif;color:#d6bfa8;letter-spacing:.08em}
-#celebration{display:none;min-height:100svh;overflow:hidden}
-#celebration.show{display:flex}
-.rocket{position:absolute;bottom:13%;left:50%;font-size:34px;opacity:0;transform:translateX(-50%);z-index:3}
-.rocket.launch{animation:launch 1.5s ease-in forwards}
-@keyframes launch{0%{opacity:1;bottom:13%;transform:translateX(-50%) scale(.8)}75%{opacity:1}100%{opacity:0;bottom:78%;transform:translateX(-50%) scale(.35)}}
-.burst{position:absolute;top:25%;left:50%;width:8px;height:8px;border-radius:50%;opacity:0;background:var(--gold);box-shadow:0 0 0 0 #ffd98a}
-.burst.go{animation:burst 1.4s ease-out forwards}
-@keyframes burst{0%{opacity:1;box-shadow:0 0 0 0 #ffd98a,0 0 0 0 #ff8a45}45%{opacity:1;box-shadow:0 -90px 0 2px #ffd98a,65px -65px 0 2px #ff8a45,90px 0 0 2px #fff0b0,65px 65px 0 2px #ffb84d,0 90px 0 2px #ffd98a,-65px 65px 0 2px #ff8a45,-90px 0 0 2px #fff0b0,-65px -65px 0 2px #ffb84d}100%{opacity:0;box-shadow:0 -120px 0 0 transparent,85px -85px 0 0 transparent,120px 0 0 0 transparent,85px 85px 0 0 transparent,0 120px 0 0 transparent,-85px 85px 0 0 transparent,-120px 0 0 0 transparent,-85px -85px 0 0 transparent}}
-.final-message{opacity:0;transform:translateY(18px);transition:all 1s ease;z-index:4}
-.final-message.reveal{opacity:1;transform:translateY(0)}
-.final-message h2{font:700 clamp(36px,10vw,58px)/1.2 Arial,sans-serif;letter-spacing:.07em;color:var(--gold);text-shadow:0 0 28px #ffb33d88;margin:0}
-.final-message p{font-size:clamp(25px,7vw,36px);font-style:italic;color:#fff0d1;margin:16px 0}
-.heart{color:#ff8b8b}
-footer{font:11px Arial,sans-serif;color:#aa9589;letter-spacing:.12em;margin-top:48px}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
-</style>
-</head>
-<body>
-<div class="stars"></div>
-<section class="hero">
-  <div class="eyebrow">A little light, just for you</div>
-  <h1>शुभ दीपावली</h1>
-  <div class="name">प्यारी ज्योति के नाम ✨</div>
-  <div class="rule"></div>
-  <p class="quote">तेरी मुस्कान से रोशन मेरी हर शाम रहे,<br>तेरे हर ख़्वाब के नाम खुशियों का पैग़ाम रहे।<br>दीपों की तरह चमकती रहे ज़िंदगी तेरी,<br>हर दिवाली पर बस तेरा ही नाम रहे।</p>
-  <div class="hint">SCROLL DOWN FOR A LITTLE SURPRISE</div>
-  <div class="scroll">⌄</div>
-</section>
-<section id="lamps">
-  <h2 class="section-title">अब एक छोटी-सी ख्वाहिश…</h2>
-  <p class="sub">इन दीयों में से किसी एक को छूकर रोशनी जगा दो।<br>शायद आज की रात कुछ और ख़ास हो जाए।</p>
-  <div class="diyas" id="diyas" aria-label="Tap a diya to light all the lamps">
-    <button class="diya-button" aria-label="दीया 1"><span class="flame"></span><span class="bowl"></span><span class="diya-label">दीया १</span></button>
-    <button class="diya-button" aria-label="दीया 2"><span class="flame"></span><span class="bowl"></span><span class="diya-label">दीया २</span></button>
-    <button class="diya-button" aria-label="दीया 3"><span class="flame"></span><span class="bowl"></span><span class="diya-label">दीया ३</span></button>
-    <button class="diya-button" aria-label="दीया 4"><span class="flame"></span><span class="bowl"></span><span class="diya-label">दीया ४</span></button>
-    <button class="diya-button" aria-label="दीया 5"><span class="flame"></span><span class="bowl"></span><span class="diya-label">दीया ५</span></button>
-  </div>
-  <div class="tap-note" id="tapNote">किसी भी दीये को प्यार से छूना ❤️</div>
-</section>
-<section id="celebration">
-  <div class="rocket" id="rocket">🚀</div>
-  <div class="burst" id="burst"></div>
-  <div class="final-message" id="finalMessage">
-    <div class="eyebrow">May your world always glow</div>
-    <h2>HAPPY DIWALI</h2>
-    <p>MY WORLD <span class="heart">♥</span></p>
-    <div class="rule"></div>
-    <div class="quote">जगमगाती रहे तू, मेरी हर दुआ में…</div>
-    <footer>MADE WITH LOVE, JUST FOR JYOTI</footer>
-  </div>
-</section>
+:root{--gold:#e9c77e;--cream:#fff0c7;--ink:#080d1c;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:#f7f1e6;font-family:var(--sans);overflow-x:hidden}
+.sky{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 10%,#293653 0%,#111b31 38%,#080d1c 78%);z-index:0}.sky:before{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 8% 18%,#fff 50%,transparent 60%),radial-gradient(1.5px 1.5px at 27% 42%,#f4dca3 50%,transparent 60%),radial-gradient(1px 1px at 74% 15%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 88% 52%,#f4dca3 50%,transparent 60%),radial-gradient(1px 1px at 51% 73%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 15% 81%,#fff 50%,transparent 60%);opacity:.55;animation:twinkle 5s ease-in-out infinite alternate}@keyframes twinkle{to{opacity:.2}}
+main{position:relative;z-index:1}.screen{min-height:100svh;padding:78px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}.kicker,.eyeline{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}.orb{width:112px;height:112px;border:1px solid #d9bc7b55;border-radius:50%;display:grid;place-items:center;margin:0 auto 35px;position:relative;box-shadow:0 0 65px #d7b76c18,inset 0 0 35px #d7b76c0d}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #d9bc7b2b;border-radius:50%;inset:-12px}.orb:after{inset:-24px;border-color:#d9bc7b14}.orb span{font:42px var(--serif);color:var(--cream)}
+h1{font:400 clamp(64px,17vw,116px)/.88 var(--serif);letter-spacing:-.075em;color:var(--cream);margin:25px 0 18px;text-shadow:0 8px 45px #e9c77e20}.hero-name{font:italic clamp(25px,6vw,37px) var(--serif);color:#f8e8c5}.intro,.section p{max-width:470px;font:16px/1.95 var(--serif);color:#cbd1dd;margin:28px auto}.gold-line{height:1px;width:74px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}.cta{border:1px solid #d9bc7b80;background:linear-gradient(135deg,#e8cb8c,#b68a4a);color:#111827;border-radius:999px;padding:15px 24px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;cursor:pointer;box-shadow:0 12px 35px #c39b4a22;transition:transform .2s}.cta:active{transform:scale(.97)}.scrollhint{position:absolute;bottom:27px;color:#8792a7;font-size:9px;letter-spacing:.22em;text-transform:uppercase}.scrollhint b{display:block;color:var(--gold);font-size:20px;font-weight:400;margin-top:8px;animation:down 1.5s infinite}@keyframes down{50%{transform:translateY(5px)}}
+.section{max-width:700px;margin:auto}.section h2{font:400 clamp(35px,9vw,58px)/1.08 var(--serif);letter-spacing:-.04em;color:var(--cream);margin:18px 0}.section p{max-width:530px;margin:16px auto}.memory{padding-top:110px;padding-bottom:110px}.letter{width:min(100%,500px);margin:38px auto 0;position:relative;border:1px solid #d6bb7a4d;background:linear-gradient(145deg,#18233aee,#10192cfa);padding:34px 27px;box-shadow:0 25px 90px #0005}.letter:before{content:"";position:absolute;inset:8px;border:1px solid #d6bb7a22;pointer-events:none}.seal{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(145deg,#e7ca8a,#9e753b);color:#1a2030;font:22px var(--serif);margin:0 auto 22px}.letter-top{font-size:9px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}.letter h3{font:italic 30px var(--serif);font-weight:400;color:var(--cream);margin:22px 0 14px}.letter p{font:16px/1.95 var(--serif);color:#d5d9e2;text-align:left;margin:0}.letter .sign{font:italic 22px var(--serif);color:var(--cream);text-align:right;margin-top:24px}
+.gift{width:100%;max-width:400px;margin:32px auto 0;min-height:190px;border:1px solid #d8bd7b55;background:linear-gradient(145deg,#1b2943,#10192b);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:27px;position:relative}.gift-icon{font:50px var(--serif);color:var(--gold);margin-bottom:8px}.gift p{font:14px/1.7 var(--serif);color:#bfc8d7;margin:0 0 18px}.reveal{display:none;animation:appear .8s ease both}.reveal.show{display:block}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.reveal h3{font:italic 28px var(--serif);font-weight:400;color:var(--cream);margin:12px 0}.reveal p{font:16px/1.9 var(--serif);color:#d7dce6}.final{min-height:100svh;overflow:hidden}.final h2{font:400 clamp(58px,16vw,108px)/.9 var(--serif);letter-spacing:-.07em;color:var(--cream);margin:24px 0 16px;text-shadow:0 0 45px #d8b66b35}.final .for{font:italic 26px var(--serif);color:#f5dba6}.final .wish{max-width:440px;font:16px/1.9 var(--serif);color:#c8cfdb;margin:28px auto}.signature{font:italic 19px var(--serif);color:var(--gold);margin-top:28px}.footer{font-size:9px;letter-spacing:.2em;color:#77839a;text-transform:uppercase;margin-top:55px}
+#fx{position:fixed;inset:0;z-index:3;pointer-events:none;width:100%;height:100%}
+@media(min-width:700px){.screen{padding-left:40px;padding-right:40px}.letter{padding:42px 44px}.orb{width:130px;height:130px}.orb span{font-size:50px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style></head>
+<body><div class="sky"></div><canvas id="fx"></canvas><main>
+<section class="screen" id="home"><div class="orb"><span>♥</span></div><div class="kicker">A new chapter begins · 01 / 01 / 2027</div><h1>HELLO,<br>2027.</h1><div class="hero-name">For my beautiful Jyoti</div><div class="gold-line"></div><p class="intro">A new year deserves a special beginning, and I couldn't let this one arrive without reminding you how much you mean to me. This little corner of the internet is just for you, my love.</p><button class="cta" onclick="document.getElementById('note').scrollIntoView({behavior:'smooth'})">A little note for you ↗</button><div class="scrollhint">there's more waiting below <b>⌄</b></div></section>
+<section class="screen memory" id="note"><div class="section"><div class="eyeline">A note, from my heart to yours</div><h2>My dearest Jyoti,</h2><div class="gold-line"></div><p>As we step into 2027, there's one thing I want you to know before anything else: having you in my life makes it more beautiful. You are not just someone I love; you are someone I want to keep choosing, appreciating and making memories with, in all the ordinary and extraordinary moments life gives us.</p><p>I hope this year is kind to you. I hope it brings you closer to every dream you carry, gives you reasons to be proud of yourself, and reminds you just how special you are. On the days when the world feels heavy, I hope you never doubt that you have someone in your corner, cheering for you and believing in you.</p><p>I can't promise that every day will be perfect, but I can promise that I want to keep showing up, keep learning how to love you better, keep laughing with you, and keep making space for the little things that become our favourite memories.</p><div class="letter"><div class="seal">J</div><div class="letter-top">A promise for the year ahead</div><h3>More us. More love.</h3><p>More silly conversations, more spontaneous smiles, more hugs that last a little longer, more adventures, and more quiet moments where simply being together is enough. I hope 2027 gives us countless reasons to look at each other and think: this is my favourite place to be.</p><div class="sign">With all my love ♥</div></div></div></section>
+<section class="screen" id="surprise"><div class="section"><div class="eyeline">One little thing before you go</div><h2 style="font:400 clamp(35px,9vw,58px)/1.08 var(--serif);color:var(--cream);margin:18px 0">A little love,<br>wrapped for you.</h2><p>Because you deserve more than just a wish. You deserve to be reminded.</p><div class="gift"><div class="gift-icon" id="giftIcon">✧</div><p id="prompt">A tiny envelope. A big feeling. All yours.</p><button class="cta" id="open" onclick="openSurprise()">Open your surprise</button><div class="reveal" id="reveal"><h3>And one more thing, my love…</h3><p>Whatever 2027 brings, I hope we keep finding our way back to each other—with patience, honesty, laughter and love. I want to celebrate your wins, hold your hand through the difficult bits, and make even the simplest days feel special.</p><p style="color:#e9c77e">You are loved, Jyoti. Not just today, not just on the easy days. Always. ♥</p></div></div></div></section>
+<section class="screen final" id="final"><div class="eyeline">To my favourite person</div><h2>HAPPY<br>NEW YEAR</h2><div class="for">My love, Jyoti ♥</div><div class="gold-line"></div><p class="wish">May 2027 bring you beautiful beginnings, peaceful nights, brave dreams and happiness that stays. And may it bring us more time, more laughter and more memories to hold close. I am so lucky to have you.</p><div class="signature">Here's to us. Always. 😘</div><div class="footer">Made with love · Just for Jyoti · 2027</div></section>
+</main>
 <script>
-(() => {
-  const buttons = [...document.querySelectorAll('.diya-button')];
-  const note = document.getElementById('tapNote');
-  const celebration = document.getElementById('celebration');
-  let done = false;
-  buttons.forEach(button => button.addEventListener('click', () => {
-    if (done) return;
-    done = true;
-    buttons.forEach((diya, i) => setTimeout(() => diya.classList.add('lit'), i * 180));
-    note.textContent = 'देखो… सारी रोशनी सिर्फ़ तुम्हारे लिए ✨';
-    setTimeout(() => {
-      celebration.classList.add('show');
-      celebration.scrollIntoView({behavior:'smooth'});
-      const rocket = document.getElementById('rocket');
-      const burst = document.getElementById('burst');
-      const message = document.getElementById('finalMessage');
-      setTimeout(() => rocket.classList.add('launch'), 450);
-      setTimeout(() => burst.classList.add('go'), 1700);
-      setTimeout(() => message.classList.add('reveal'), 2300);
-    }, 1450);
-  }));
-})();
-</script>
-</body>
-</html>
+const canvas=document.getElementById('fx'),ctx=canvas.getContext('2d');let particles=[],raf=0;function size(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}addEventListener('resize',size);size();
+function fireworks(n){const colors=['#f6d991','#fff0c2','#e7a5b5','#a9c5e8'];for(let k=0;k<n;k++){let x=Math.random()*innerWidth,y=Math.random()*innerHeight*.65+25;for(let i=0;i<24;i++){let a=Math.PI*2*i/24,s=1.1+Math.random()*2.8;particles.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:48+Math.random()*20,max:68,c:colors[k%4]})}}if(!raf)draw()}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);particles=particles.filter(p=>p.life>0);for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.018;p.vx*=.99;p.life--;ctx.globalAlpha=p.life/p.max;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,1.5,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;if(particles.length)raf=requestAnimationFrame(draw);else{raf=0;ctx.clearRect(0,0,innerWidth,innerHeight)}}
+function openSurprise(){document.getElementById('open').style.display='none';document.getElementById('prompt').style.display='none';document.getElementById('giftIcon').textContent='♥';document.getElementById('reveal').classList.add('show');fireworks(24)}
+let done=false;new IntersectionObserver(es=>{if(!done&&es.some(e=>e.isIntersecting)){done=true;setTimeout(()=>fireworks(14),450)}},{threshold:.55}).observe(document.getElementById('final'));
+</script></body></html>
